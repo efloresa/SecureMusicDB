@@ -1,0 +1,40 @@
+<loader version="1.0">
+<application id="SecureMusicDB">
+<name>
+SecureMusicDB
+</name>
+<description/>
+<version>
+1.0
+</version>
+<vendor>
+</vendor>
+<copyright>
+</copyright>
+<fileset Java="1.3">
+<directory/>
+<files>
+SecureMusicDB.cod
+</files>
+</fileset>
+<application id="mep_client_api">
+<name/>
+<description/>
+<version>
+1.0
+</version>
+<vendor>
+Sun Microsystems Inc.
+</vendor>
+<copyright>
+Copyright (c) 2008 Sun Microsystems Inc.
+</copyright>
+<fileset Java="1.3">
+<directory/>
+<files>
+mep_client_api.cod
+</files>
+</fileset>
+</application>
+</application>
+</loader

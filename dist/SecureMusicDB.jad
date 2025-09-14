@@ -1,0 +1,28 @@
+Manifest-Version: 1.0
+MIDlet-Version: 1.0
+MIDlet-Jar-Size: 60939
+RIM-COD-URL-4: SecureMusicDB-4.cod
+RIM-COD-SHA1-4: bc 85 7d 6c 60 41 99 0d 3c 91 65 29 fd 39 75 1e 09 8d cd de
+RIM-COD-URL-3: SecureMusicDB-3.cod
+RIM-COD-SHA1-3: 61 21 3f c0 ba b2 06 a1 72 4b 54 c2 fe 28 68 6f b5 33 3e 1c
+RIM-COD-URL-2: SecureMusicDB-2.cod
+MicroEdition-Configuration: CLDC-1.1
+MIDlet-Jar-URL: SecureMusicDB.jar
+RIM-COD-Module-Dependencies: net_rim_cldc
+RIM-COD-SHA1-2: 76 c9 8a b4 43 08 c7 12 5a c1 8b 3b 97 fe 4d 5e 20 49 a0 06
+RIM-COD-URL-1: SecureMusicDB-1.cod
+RIM-COD-Size-4: 17032
+RIM-COD-SHA1-1: 76 31 56 d7 d5 c8 aa a2 76 dd 9d e8 58 af ff 85 a7 1f e9 7e
+RIM-COD-Size-3: 49956
+RIM-COD-Size-2: 50988
+RIM-COD-Size-1: 49836
+RIM-COD-Module-Name: SecureMusicDB
+MIDlet-Name: securemusicdb
+RIM-COD-Size: 59056
+RIM-COD-Creation-Time: 1279487677
+MIDlet-1: MepSecureJdbcMIDlet,/Clear_Note_32.png,sample.SecureJdbcMIDlet
+RIM-COD-URL: SecureMusicDB.cod
+RIM-COD-SHA1: e4 3d 20 d5 09 91 c4 8a 28 ce eb 8b d7 ef 3e 52 68 38 e5 ff
+MIDlet-Permissions: javax.microedition.io.Connector.file.read, javax.microedition.io.Connector.file.write, javax.microedition.io.Connector.http, javax.microedition.io.Connector.https, javax.microedition.io.Connector.socket, javax.microedition.io.Connector.ssl
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Vendor: Sun Microsystems, Inc.
